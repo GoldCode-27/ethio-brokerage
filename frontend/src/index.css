@@ -7,3 +7,16 @@
 *{
   font-family: "Outfit", sans-serif;
 }
+
+body {
+  margin: 0;
+  color: #1f2937;
+  background: #f8fafc;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+::selection {
+  color: white;
+  background: #651C18;
+}
